@@ -1,0 +1,13 @@
+# сирий датасет і згенеровані CSV (відтворюються convert.py)
+ml-1m/
+ml-1m.zip
+*.dat
+import/*.csv
+*.zip
+
+# Python / IDE / OS
+__pycache__/
+.venv/
+.idea/
+.vscode/
+.DS_Store
