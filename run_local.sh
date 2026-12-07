@@ -36,7 +36,7 @@ run() {
   return $rc
 }
 
-run part2_load        part2_load.cypher                 || exit 1
+run part2_load        queries/part2_load.cypher                || exit 1
 run part3             queries/part3.cypher              || exit 1
 run part4_supernodes  queries/part4_supernodes.cypher   || exit 1
 run part5_gds         queries/part5_gds.cypher          # додаткова частина: не зупиняємось при помилці

@@ -8,17 +8,22 @@
 .
 ├── docker-compose.yml           # Neo4j 5.18 community + APOC + GDS
 ├── convert.py                   # *.dat (::, Latin-1) -> import/*.csv (кома, UTF-8)
-├── part2_load.cypher            # обмеження/індекси, вузли, ребра, перевірки
+├── import/                      # CSV для LOAD CSV (генерує convert.py)
+│   ├── movies.csv
+│   ├── users.csv
+│   └── ratings.csv              # 22 МБ, у репозиторій не входить — див. нижче
 ├── queries/
+│   ├── part2_load.cypher        # обмеження/індекси, вузли, ребра, перевірки
 │   ├── part3.cypher             # 6 запитів
 │   ├── part4_supernodes.cypher  # супервузли, розподіл ступенів, PROFILE
 │   └── part5_gds.cypher         # PageRank, Louvain, Дейкстра (додаткова частина)
 ├── run_local.sh                 # повний прогін: датасет -> Neo4j -> частини 2–5
-├── import/                      # сюди convert.py пише CSV (у git не комітяться)
 └── logs/                        # повний вивід кожного .cypher з останнього прогону
 ```
 
 ## Запуск
+
+`import/ratings.csv` (1 000 209 рядків, 22 МБ) не включено в репозиторій і архів через розмір: він детерміновано відтворюється з `ratings.dat` командою `python3 convert.py ml-1m`. `movies.csv` і `users.csv` лежать у `import/`.
 
 ```bash
 bash run_local.sh
@@ -87,7 +92,7 @@ Neo4j Browser: http://localhost:7474 (neo4j / password123).
 
 ## Частина 2 — завантаження даних
 
-Файл [`part2_load.cypher`](part2_load.cypher), вивід у [`logs/part2_load.log`](logs/part2_load.log).
+Файл [`queries/part2_load.cypher`](queries/part2_load.cypher), вивід у [`logs/part2_load.log`](logs/part2_load.log).
 
 | Крок | Що робить і чому так |
 | --- | --- |
