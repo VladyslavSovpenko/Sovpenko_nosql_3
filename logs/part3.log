@@ -1,0 +1,158 @@
++----------------------------------------------------------------------------------+
+| title                                               | year | avgRating | ratings |
++----------------------------------------------------------------------------------+
+| "Usual Suspects, The"                               | 1995 | 4.52      | 1783    |
+| "Close Shave, A"                                    | 1995 | 4.52      | 657     |
+| "Rear Window"                                       | 1954 | 4.48      | 1050    |
+| "Third Man, The"                                    | 1949 | 4.45      | 480     |
+| "Sixth Sense, The"                                  | 1999 | 4.41      | 2459    |
+| "North by Northwest"                                | 1959 | 4.38      | 1315    |
+| "Silence of the Lambs, The"                         | 1991 | 4.35      | 2578    |
+| "Chinatown"                                         | 1974 | 4.34      | 1185    |
+| "Manchurian Candidate, The"                         | 1962 | 4.33      | 765     |
+| "Matrix, The"                                       | 1999 | 4.32      | 2590    |
+| "Strangers on a Train"                              | 1951 | 4.3       | 482     |
+| "M"                                                 | 1931 | 4.3       | 308     |
+| "Notorious"                                         | 1946 | 4.29      | 445     |
+| "Vertigo"                                           | 1958 | 4.27      | 905     |
+| "Shadow of a Doubt"                                 | 1943 | 4.27      | 233     |
+| "Fargo"                                             | 1996 | 4.25      | 2513    |
+| "Some Folks Call It a Sling Blade"                  | 1993 | 4.25      | 306     |
+| "Seven Days in May"                                 | 1964 | 4.25      | 165     |
+| "L.A. Confidential"                                 | 1997 | 4.22      | 2288    |
+| "Psycho"                                            | 1960 | 4.22      | 1263    |
+| "Touch of Evil"                                     | 1958 | 4.22      | 514     |
+| "Sling Blade"                                       | 1996 | 4.21      | 1177    |
+| "Rebecca"                                           | 1940 | 4.2       | 386     |
+| "Killer, The (Die xue shuang xiong)"                | 1989 | 4.2       | 244     |
+| "Lady Vanishes, The"                                | 1938 | 4.19      | 199     |
+| "Taxi Driver"                                       | 1976 | 4.18      | 1240    |
+| "Charade"                                           | 1963 | 4.18      | 306     |
+| "Arsenic and Old Lace"                              | 1944 | 4.17      | 672     |
+| "Alien"                                             | 1979 | 4.16      | 2024    |
+| "Terminator, The"                                   | 1984 | 4.15      | 2098    |
+| "Green Mile, The"                                   | 1999 | 4.15      | 1222    |
+| "Reservoir Dogs"                                    | 1992 | 4.14      | 1259    |
+| "Aliens"                                            | 1986 | 4.13      | 1820    |
+| "Die Hard"                                          | 1988 | 4.12      | 1666    |
+| "Seven (Se7en)"                                     | 1995 | 4.11      | 1137    |
+| "Professional, The (a.k.a. Leon: The Professional)" | 1994 | 4.11      | 923     |
+| "Fugitive, The"                                     | 1993 | 4.1       | 1995    |
+| "French Connection, The"                            | 1971 | 4.1       | 861     |
+| "To Catch a Thief"                                  | 1955 | 4.1       | 443     |
+| "Gaslight"                                          | 1944 | 4.1       | 187     |
+| "Key Largo"                                         | 1948 | 4.08      | 461     |
+| "Dial M for Murder"                                 | 1954 | 4.08      | 379     |
+| "39 Steps, The"                                     | 1935 | 4.08      | 253     |
+| "2001: A Space Odyssey"                             | 1968 | 4.07      | 1716    |
+| "Terminator 2: Judgment Day"                        | 1991 | 4.06      | 2649    |
+| "Hunt for Red October, The"                         | 1990 | 4.05      | 1652    |
+| "Diva"                                              | 1981 | 4.05      | 257     |
+| "Spiral Staircase, The"                             | 1946 | 4.05      | 43      |
+| "Three Days of the Condor"                          | 1975 | 4.04      | 319     |
+| "Body Heat"                                         | 1981 | 4.03      | 504     |
+| "Nikita (La Femme Nikita)"                          | 1990 | 4.01      | 733     |
+| "Suspicion"                                         | 1941 | 4.01      | 167     |
++----------------------------------------------------------------------------------+
+
+52 rows
+ready to start consuming query after 85 ms, results consumed after another 129 ms
++-------------------------------+
+| users_with_more_than_50_fives |
++-------------------------------+
+| 1390                          |
++-------------------------------+
+
+1 row
+ready to start consuming query after 47 ms, results consumed after another 142 ms
++-------------------------------+
+| userId | gender | age | fives |
++-------------------------------+
+| 4277   | "M"    | 35  | 571   |
+| 4169   | "M"    | 50  | 476   |
+| 3032   | "M"    | 25  | 466   |
+| 4448   | "M"    | 25  | 434   |
+| 5100   | "M"    | 50  | 424   |
+| 1680   | "M"    | 25  | 406   |
+| 549    | "M"    | 25  | 402   |
+| 2909   | "M"    | 25  | 396   |
+| 3391   | "M"    | 18  | 387   |
+| 1285   | "M"    | 35  | 377   |
++-------------------------------+
+
+10 rows
+ready to start consuming query after 70 ms, results consumed after another 59 ms
++----------------------------------------------------------+
+| title                             | year | user1 | user2 |
++----------------------------------------------------------+
+| "Awakenings"                      | 1990 | 5     | 4     |
+| "Dead Poets Society"              | 1989 | 4     | 5     |
+| "Driving Miss Daisy"              | 1989 | 4     | 5     |
+| "One Flew Over the Cuckoo's Nest" | 1975 | 5     | 5     |
+| "Saving Private Ryan"             | 1998 | 5     | 4     |
+| "To Kill a Mockingbird"           | 1962 | 4     | 4     |
++----------------------------------------------------------+
+
+6 rows
+ready to start consuming query after 142 ms, results consumed after another 3 ms
++--------------------------------------------------------+
+| genre         | avgRating | stdDev | ratings | pctHigh |
++--------------------------------------------------------+
+| "Film-Noir"   | 4.075     | 0.933  | 18261   | 76.3    |
+| "Documentary" | 3.933     | 1.033  | 7910    | 72.3    |
+| "War"         | 3.893     | 1.065  | 68527   | 69.4    |
+| "Drama"       | 3.766     | 1.046  | 354529  | 64.4    |
+| "Crime"       | 3.709     | 1.078  | 79541   | 62.0    |
+| "Animation"   | 3.685     | 1.082  | 43293   | 61.5    |
+| "Mystery"     | 3.668     | 1.087  | 40178   | 60.5    |
+| "Musical"     | 3.666     | 1.101  | 41533   | 60.5    |
+| "Western"     | 3.638     | 1.1    | 20683   | 59.5    |
+| "Romance"     | 3.607     | 1.067  | 147523  | 58.0    |
+| "Thriller"    | 3.57      | 1.107  | 189680  | 57.1    |
+| "Comedy"      | 3.522     | 1.121  | 356580  | 55.2    |
+| "Action"      | 3.491     | 1.133  | 257457  | 53.9    |
+| "Adventure"   | 3.477     | 1.129  | 133953  | 53.0    |
+| "Sci-Fi"      | 3.467     | 1.157  | 157294  | 52.9    |
+| "Fantasy"     | 3.447     | 1.133  | 36301   | 51.6    |
+| "Children's"  | 3.422     | 1.161  | 72186   | 51.6    |
+| "Horror"      | 3.215     | 1.226  | 76386   | 44.6    |
++--------------------------------------------------------+
+
+18 rows
+ready to start consuming query after 53 ms, results consumed after another 1000 ms
++----------------------------------------------------------------------------------------------------+
+| title                                            | year | neighbours | similarityScore | avgRating |
++----------------------------------------------------------------------------------------------------+
+| "It's a Wonderful Life"                          | 1946 | 29         | 971             | 4.9       |
+| "Silence of the Lambs, The"                      | 1991 | 28         | 935             | 4.82      |
+| "Star Wars: Episode VI - Return of the Jedi"     | 1983 | 28         | 933             | 4.5       |
+| "Star Wars: Episode V - The Empire Strikes Back" | 1980 | 28         | 933             | 4.71      |
+| "Shawshank Redemption, The"                      | 1994 | 27         | 909             | 4.74      |
+| "Forrest Gump"                                   | 1994 | 27         | 907             | 4.63      |
+| "Pinocchio"                                      | 1940 | 27         | 902             | 4.59      |
+| "Raiders of the Lost Ark"                        | 1981 | 27         | 900             | 4.78      |
+| "Close Encounters of the Third Kind"             | 1977 | 27         | 896             | 4.63      |
+| "Shakespeare in Love"                            | 1998 | 26         | 875             | 4.65      |
++----------------------------------------------------------------------------------------------------+
+
+10 rows
+ready to start consuming query after 118 ms, results consumed after another 105 ms
++-------------------------------------------------------+
+| hops | chain                                          |
++-------------------------------------------------------+
+| 2    | ["User 1", "Saving Private Ryan", "User 6040"] |
++-------------------------------------------------------+
+
+1 row
+ready to start consuming query after 46 ms, results consumed after another 6 ms
++--------------------------------------------------------------------------------------------------------------------+
+| userA | ratingsA | userB | ratingsB | hops | chain                                                                 |
++--------------------------------------------------------------------------------------------------------------------+
+| 98    | 20       | 160   | 20       | 2    | ["User 98", "Star Wars: Episode VI - Return of the Jedi", "User 160"] |
+| 98    | 20       | 4169  | 2314     | 2    | ["User 98", "Odd Couple, The", "User 4169"]                           |
+| 4169  | 2314     | 160   | 20       | 2    | ["User 4169", "American Beauty", "User 160"]                          |
++--------------------------------------------------------------------------------------------------------------------+
+
+3 rows
+ready to start consuming query after 78 ms, results consumed after another 44 ms
+(part3: 3 с, exit 0)

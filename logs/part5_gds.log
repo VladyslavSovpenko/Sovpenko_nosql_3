@@ -1,0 +1,216 @@
++-----------+
+| graphName |
++-----------+
++-----------+
+
+0 rows
+ready to start consuming query after 34 ms, results consumed after another 2 ms
++-----------+
+| graphName |
++-----------+
++-----------+
+
+0 rows
+ready to start consuming query after 14 ms, results consumed after another 1 ms
++-------------+
+| graphName   |
++-------------+
+| "userGraph" |
++-------------+
+
+1 row
+ready to start consuming query after 4 ms, results consumed after another 1 ms
+0 rows
+ready to start consuming query after 10 ms, results consumed after another 0 ms
+0 rows
+ready to start consuming query after 69 ms, results consumed after another 0 ms
+Deleted 50000 relationships
+0 rows
+ready to start consuming query after 36 ms, results consumed after another 0 ms
+0 rows
+ready to start consuming query after 18 ms, results consumed after another 0 ms
+Set 6040 properties
++------------+
+| top_movies |
++------------+
+| 500        |
++------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 10 ms
+Set 500 properties
++----------------+
+| co_rated_edges |
++----------------+
+| 50000          |
++----------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 1789 ms
+Created 50000 relationships, Set 50000 properties
++----------------------------------------------+
+| graphName    | nodeCount | relationshipCount |
++----------------------------------------------+
+| "movieGraph" | 3883      | 100000            |
++----------------------------------------------+
+
+1 row
+ready to start consuming query after 0 ms, results consumed after another 28 ms
++--------------------------------------------------------------------------------------------------+
+| title                                            | year | pageRank | ratings | coRatedNeighbours |
++--------------------------------------------------------------------------------------------------+
+| "Star Wars: Episode IV - A New Hope"             | 1977 | 5.7541   | 2991    | 474               |
+| "Raiders of the Lost Ark"                        | 1981 | 5.0545   | 2514    | 465               |
+| "American Beauty"                                | 1999 | 5.0171   | 3428    | 457               |
+| "Star Wars: Episode V - The Empire Strikes Back" | 1980 | 4.7383   | 2990    | 463               |
+| "Matrix, The"                                    | 1999 | 4.5426   | 2590    | 468               |
+| "Sixth Sense, The"                               | 1999 | 4.2532   | 2459    | 463               |
+| "Shawshank Redemption, The"                      | 1994 | 4.1676   | 2227    | 451               |
+| "Godfather, The"                                 | 1972 | 4.1162   | 2223    | 435               |
+| "Silence of the Lambs, The"                      | 1991 | 3.9287   | 2578    | 447               |
+| "Schindler's List"                               | 1993 | 3.8981   | 2304    | 438               |
++--------------------------------------------------------------------------------------------------+
+
+10 rows
+ready to start consuming query after 1 ms, results consumed after another 45 ms
++------------------------------------------------------------+
+| title                                            | ratings |
++------------------------------------------------------------+
+| "American Beauty"                                | 3428    |
+| "Star Wars: Episode IV - A New Hope"             | 2991    |
+| "Star Wars: Episode V - The Empire Strikes Back" | 2990    |
+| "Star Wars: Episode VI - Return of the Jedi"     | 2883    |
+| "Jurassic Park"                                  | 2672    |
+| "Saving Private Ryan"                            | 2653    |
+| "Terminator 2: Judgment Day"                     | 2649    |
+| "Matrix, The"                                    | 2590    |
+| "Back to the Future"                             | 2583    |
+| "Silence of the Lambs, The"                      | 2578    |
++------------------------------------------------------------+
+
+10 rows
+ready to start consuming query after 1 ms, results consumed after another 5 ms
++--------------+
+| graphName    |
++--------------+
+| "movieGraph" |
++--------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 2 ms
+0 rows
+ready to start consuming query after 33 ms, results consumed after another 0 ms
+Deleted 50000 relationships
+0 rows
+ready to start consuming query after 2 ms, results consumed after another 0 ms
+Set 500 properties
++---------------+
+| similar_edges |
++---------------+
+| 50000         |
++---------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 1841 ms
+Created 50000 relationships, Set 50000 properties
++--------------------------------------------------+
+| graphName        | nodeCount | relationshipCount |
++--------------------------------------------------+
+| "userSimilarity" | 6040      | 100000            |
++--------------------------------------------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 20 ms
++-----------------------------------------+
+| communityCount | modularity | ranLevels |
++-----------------------------------------+
+| 5225           | 0.1263     | 1         |
++-----------------------------------------+
+
+1 row
+ready to start consuming query after 1 ms, results consumed after another 12349 ms
++------------------+
+| community | size |
++------------------+
+| 523       | 268  |
+| 542       | 265  |
+| 751       | 186  |
+| 52        | 99   |
+| 740       | 2    |
++------------------+
+
+5 rows
+ready to start consuming query after 1 ms, results consumed after another 3 ms
++----------------------------------------------------------------------------------------------------------+
+| community | size | topGenresByLift                                              | avgAgeCode | pctFemale |
++----------------------------------------------------------------------------------------------------------+
+| 523       | 268  | ["Documentary (1.67)", "Film-Noir (1.59)", "Mystery (1.29)"] | 35.5       | 30.2      |
+| 542       | 265  | ["Adventure (1.37)", "Action (1.37)", "Fantasy (1.35)"]      | 26.6       | 21.1      |
+| 751       | 186  | ["Documentary (1.44)", "Crime (1.26)", "Drama (1.19)"]       | 26.5       | 25.8      |
+| 52        | 99   | ["Horror (1.74)", "Children's (1.42)", "Animation (1.39)"]   | 29.7       | 32.3      |
+| 740       | 2    | ["Horror (22.43)", "Mystery (1.82)", "Thriller (1.75)"]      | 21.5       | 0.0       |
++----------------------------------------------------------------------------------------------------------+
+
+5 rows
+ready to start consuming query after 1 ms, results consumed after another 77 ms
++------------------+
+| graphName        |
++------------------+
+| "userSimilarity" |
++------------------+
+
+1 row
+ready to start consuming query after 0 ms, results consumed after another 1 ms
++---------------------------------------------+
+| graphName   | nodeCount | relationshipCount |
++---------------------------------------------+
+| "userGraph" | 6040      | 100000            |
++---------------------------------------------+
+
+1 row
+ready to start consuming query after 0 ms, results consumed after another 22 ms
++---------------------------------------------+
+| userA | userB | hops | path                 |
++---------------------------------------------+
+| 53    | 991   | 2.0  | [53, 594, 991]       |
+| 991   | 972   | 3.0  | [991, 594, 731, 972] |
+| 310   | 991   | 3.0  | [310, 10, 594, 991]  |
+| 53    | 310   | 1.0  | [53, 310]            |
++---------------------------------------------+
+
+4 rows
+ready to start consuming query after 0 ms, results consumed after another 14 ms
++----------------------------------------+
+| source | reachable | avgHops | maxHops |
++----------------------------------------+
+| 1      | 817       | 2.0     | 3.0     |
+| 263    | 817       | 1.87    | 3.0     |
+| 518    | 817       | 1.64    | 3.0     |
+| 760    | 817       | 1.97    | 3.0     |
+| 1000   | 817       | 1.82    | 3.0     |
++----------------------------------------+
+
+5 rows
+ready to start consuming query after 44 ms, results consumed after another 42 ms
++------------------------+
+| usersInSimilarityGraph |
++------------------------+
+| 820                    |
++------------------------+
+
+1 row
+ready to start consuming query after 12 ms, results consumed after another 3 ms
++-------------+
+| graphName   |
++-------------+
+| "userGraph" |
++-------------+
+
+1 row
+ready to start consuming query after 3 ms, results consumed after another 0 ms
+0 rows
+ready to start consuming query after 40 ms, results consumed after another 0 ms
+Deleted 50000 relationships
+0 rows
+ready to start consuming query after 4 ms, results consumed after another 0 ms
+Set 6040 properties
