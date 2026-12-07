@@ -1,9 +1,11 @@
-# сирий датасет і згенеровані CSV (відтворюються convert.py)
+# сирий датасет (відтворюється з ml-1m.zip)
 ml-1m/
 ml-1m.zip
 *.dat
-import/*.csv
 *.zip
+
+# 22 МБ — відтворюється convert.py
+import/ratings.csv
 
 # Python / IDE / OS
 __pycache__/
